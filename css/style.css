@@ -1,0 +1,137 @@
+/* Загальні стилі */
+* {
+    box-sizing: border-box; /* в ширину width та висоту height елемента враховуються рамки border та відступи padding */
+}
+body {
+	margin:0;
+}
+.app {
+	padding-top: 1px;
+    font-family: Verdana,Geneva,sans-serif; 
+	position:relative;
+	background-size: cover;
+	background-attachment: fixed;
+	background-image: url(../img/ss.jpg);
+	min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.content{
+	color:navy;
+	font-family: Times New Roman;
+}
+.main {
+	width: 800px;
+	border: 4px solid #e31ee3;
+	margin: 0 auto; /*центрування блоку*/
+	background-color:#dfa8e6;
+}
+.tab-menu {
+	display: flex; /*ставить в рядок*/
+}
+
+.tab {
+	width: 200px;
+	height: 80px;
+	background-color: lavender;
+	color: black;
+	font-size: 22px;
+	text-align: center;
+	border: 10px double deeppink;
+	cursor: pointer;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.content {
+	display:block;
+	align-items: center;
+	gap: 30px;
+	padding-right: 20px;
+	padding-left: 20px;
+	padding-top: 30px;
+	padding-bottom: 30px;
+}
+
+.s {
+	background-image: url(../img/dd.jpg);
+	color:#d4d1e6;
+	background-position: center;
+	background-size:200px 80px;
+	color:#dcecf7;
+	font-family: Impact; 
+	letter-spacing: 5px;
+	line-height: 1;
+}
+
+.tab:hover {
+	color:DarkSlateBlue;
+}
+
+.an {
+	font-family: impact;
+	color:blue violet;
+}
+
+.s:hover {
+	color:white;
+		text-shadow:3px 3px 5px black;
+}
+
+.ab {
+	margin-top: 5px;
+	margin-bottom: 5px;
+	border: 10px dashed #efedf0;
+	border-radius: 20px;
+}
+
+.l {
+	background-image: url(../img/lat.avif);
+	color:#d4d1e6;
+	background-position: center;
+	background-size:200px 80px;
+	color:#fcefe8;
+	font-family: Impact; 
+	letter-spacing: 5px;
+	line-height: 1; 
+}
+.l:hover {
+	color:white;
+		text-shadow:3px 3px 5px black;
+}
+
+.w {
+	background-image: url(../img/imagess.jpg);
+	color:#d4d1e6;
+	background-position: center;
+	background-size:200px 80px;
+	color:#fcefe8;
+	font-family: Impact; 
+	letter-spacing: 5px;
+	line-height: 1; 
+}
+
+.w:hover {
+	color:white;
+		text-shadow:3px 3px 5px black;
+}
+ .q {
+	 background-image: url(../img/s.avif);
+	color:#d4d1e6;
+	background-position: center;
+	background-size:200px 80px;
+	color:#fcefe8;
+	font-family: Impact; 
+	letter-spacing: 5px;
+	line-height: 1; 
+}
+
+/q:hover {
+	color:white;
+		text-shadow:3px 3px 5px black;
+}
